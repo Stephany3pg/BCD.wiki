@@ -1,7 +1,7 @@
 Legenda:
     - Formato de entidade: Entidade (atributos)
     - Identificador único: **negrito e sublinhado**
-***
+
 
     - Referência: sublinhado e identificado posteriormente
 
