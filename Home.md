@@ -11,8 +11,8 @@ Aluno (<u>**documento**</u>, nome, idade, telefone, e-mail)
 
 
 
-Curso(<u>**número**</u>, nome, <u>campus</u>)
-*       campus referencia Campus(nome)
+Curso(<u>**número**</u>, nome, <u>câmpus</u>)
+*       câmpus referencia Câmpus(nome)
 
 
 Matrícula(<u>**número**</u>, <u>aluno</u>, <u>curso</u>)
@@ -28,15 +28,15 @@ Horário(<u>**hora**</u>, <u>**dia da semana**</u>, Semana A/B, <u>semestre</u>)
 *       semestre referencia Semestre(semestre)
 
 
-Pré-requisito(<u>**Obrigatório**</u>, Eixo, Carga horária mínima, Carga horária máxima)
+Pré-requisito(<u>**Obrigatório**</u>, Eixo, CH mín)
 
 
 DisciplinasExigidas(<u>**disciplina**</u>, <u>**préRequisito**</u>)
 *       disciplina referencia Disciplina(código)
 *       préRequisito referencia Pré-requisito(obrigatório)
 
-PedidoDeMatrícula(sessão,CHmin,CHmáx, tipo,<u>matricula</u>,<u>disciplina</u>)
-*        matricula referencia Matricula(numero)
+PedidoDeMatrícula(<u>**sessão**</u>, CHmin, CHmáx, tipo, <u>matrícula</u>, <u>disciplina</u>)
+*        matrícula referencia Matricula(número)
 *        disciplina referencia disciplina(código)
 
 
@@ -45,8 +45,8 @@ Disciplina(<u>**código**</u>, nome, CH, <u>fase</u>, <u>horário</u>, <u>dia da
 *       horário referencia Horário(hora)
 *       dia da semana referencia Horário(dia da semana)
 
-Professor(documento, nome, <u>campus</u>)
-*       campus referencia Campus(nome)
+Professor(<u>**documento**</u>, nome, <u>campus</u>)
+*       câmpus referencia Câmpus(nome)
 
 DisciplinasMinistradas(<u>**professor**</u>, <u>**disciplina**</u>)
 *        disciplina referencia Disciplina(código)
@@ -56,7 +56,7 @@ Currículo(<u>**implantação**</u>,<u>curso</u>)
 *        curso referencia Curso(número)
 
 
-Campus(nome)
+Campus(<u>**nome**</u>)
 
 
 Semestre(ano,<u>**semestre**</u>)
