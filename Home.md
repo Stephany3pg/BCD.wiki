@@ -2,9 +2,9 @@
 
 Legenda:
 
-*       Formato de entidade: Entidade (atributos)
-*       Identificador único: <u>**negrito e sublinhado**</u>
-*       Referência: <u>sublinhado</u> e identificado posteriormente
+1. Formato de entidade: Entidade (atributos)
+2. Identificador único: <u>**negrito e sublinhado**</u>
+3. Referência: <u>sublinhado</u> e identificado posteriormente
 
 
 Aluno (<u>**documento**</u>, nome, idade, telefone, e-mail)
@@ -24,9 +24,9 @@ DisciplinasCursadas( <u>**matrícula**</u>, <u>**disciplina**</u>)
 *        matrícula referencia Matrícula(número)
 *        disciplina referencia Disciplina(código)
 
-Horário(<u>**hora**</u>, <u>**dia da semana**</u>, Semana A/B, <u>semestre</u>)
+Horário(<u>**hora**</u>, <u>**dia da semana**</u>, Semana A/B, <u>anos</u>, <u>semestre</u>)
 *       semestre referencia Semestre(semestre)
-
+*       anos referencia Semestre(ano)
 
 Pré-requisito(<u>**Obrigatório**</u>, Eixo, CH mín)
 
@@ -36,7 +36,7 @@ DisciplinasExigidas(<u>**disciplina**</u>, <u>**préRequisito**</u>)
 *       préRequisito referencia Pré-requisito(obrigatório)
 
 PedidoDeMatrícula(<u>**sessão**</u>, CHmin, CHmáx, tipo, <u>matrícula</u>, <u>disciplina</u>)
-*        matrícula referencia Matricula(número)
+*        matrícula referencia Matrícula(número)
 *        disciplina referencia disciplina(código)
 
 
@@ -52,11 +52,11 @@ DisciplinasMinistradas(<u>**professor**</u>, <u>**disciplina**</u>)
 *        disciplina referencia Disciplina(código)
 *        professor referencia Professor(documento)
 
-Currículo(<u>**implantação**</u>,<u>curso</u>)
+Currículo(<u>**implantação**</u>, <u>curso</u>)
 *        curso referencia Curso(número)
 
 
 Campus(<u>**nome**</u>)
 
 
-Semestre(ano,<u>**semestre**</u>)
+Semestre(ano, <u>**semestre**</u>)
