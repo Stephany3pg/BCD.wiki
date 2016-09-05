@@ -1,4 +1,4 @@
-#Entidade Relacional projeto BCD 2016-2
+#Diagrama ER projeto BCD 2016-2
 
 Legenda:
 
