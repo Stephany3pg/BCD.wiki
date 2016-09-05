@@ -65,7 +65,7 @@ DisciplinasMinistradas(<u>**professor**</u>, <u>**disciplina**</u>)
 
 ***
 
-Currículo(<u>**implantação**</u>, <u>curso</u>)
+Currículo(<u>**número**</u>, implantação, <u>curso</u>)
 *        curso referencia Curso(número)
 
 ***
