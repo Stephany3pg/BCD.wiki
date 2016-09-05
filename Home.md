@@ -1,5 +1,5 @@
 
-
+***
 Legenda:
 
 1. Formato de entidade: Entidade (atributos)
