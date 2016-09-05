@@ -32,7 +32,7 @@ Horário(<u>**hora**</u>, <u>**dia da semana**</u>, Semana A/B, <u>anos</u>, <u>
 *       anos referencia Semestre(ano)
 
 ***
-Pré-requisito(<u>**Obrigatório**</u>, Eixo, CH mín)
+Pré-requisito(<u>**obrigatório**</u>, Eixo, CH mín)
 
 ***
 
