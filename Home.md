@@ -24,15 +24,14 @@ DisciplinasCursadas( <u>**matrícula**</u>, <u>**disciplina**</u>)
 *        matrícula referencia Matrícula(número)
 *        disciplina referencia Disciplina(código)
 
-Horário(hora, dia da semana, Semana A/B,disciplina,semestre)
-*        disciplina referencia disciplina(código)
-*        semestre referencia semestre(codigo)
+Horário(<u>**hora**</u>, <u>**dia da semana**</u>, Semana A/B, <u>semestre</u>)
+*       semestre referencia Semestre(semestre)
 
 
-Pré-requisito(Obrigatório, Eixo, Carga horária mínima, Carga horária máxima)
+Pré-requisito(<u>**Obrigatório**</u>, Eixo, Carga horária mínima, Carga horária máxima)
 
 
-DisciplinasExigidas(disciplina, préRequisito)
+DisciplinasExigidas(<u>**disciplina**</u>, <u>**préRequisito**</u>)
 *       disciplina referencia Disciplina(código)
 *       préRequisito referencia Pré-requisito(obrigatório)
 
@@ -41,9 +40,10 @@ PedidoDeMatrícula(sessão,CHmin,CHmáx, tipo,<u>matricula</u>,<u>disciplina</u>
 *        disciplina referencia disciplina(código)
 
 
-Disciplina(<u>**código**</u>, nome, CH, <u>fase</u>)
+Disciplina(<u>**código**</u>, nome, CH, <u>fase</u>, <u>horário</u>, <u>dia da semana</u>)
 *       fase referencia Semestre(semestre)
-
+*       horário referencia Horário(hora)
+*       dia da semana referencia Horário(dia da semana)
 
 Professor(documento, nome, <u>campus</u>)
 *       campus referencia Campus(nome)
