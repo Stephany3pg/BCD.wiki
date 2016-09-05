@@ -1,5 +1,6 @@
+#Entidade Relacional projeto BCD 2016-2
 
-#Legenda:
+Legenda:
 
 1. Formato de entidade: Entidade (atributos)
 2. Identificador único: <u>**negrito e sublinhado**</u>
