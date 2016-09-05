@@ -7,12 +7,13 @@ Legenda:
 *       Referência: <u>sublinhado</u> e identificado posteriormente
 
 
-Aluno (<u>**documento**</u>, nome, idade, telefone, email)
+Aluno (<u>**documento**</u>, nome, idade, telefone, e-mail)
+
 
 
 Curso(<u>**número**</u>, nome, <u>campus</u>)
 *       campus referencia Campus(nome)
- 
+
 
 Matrícula(<u>**número**</u>, <u>aluno</u>, <u>curso</u>)
 *        aluno referencia Aluno(documento)
@@ -28,10 +29,14 @@ Horário(hora, dia da semana, Semana A/B,disciplina,semestre)
 *        semestre referencia semestre(codigo)
 
 
-Pré-requisito(Obrigatório, Eixo, Carga horária mínima/máxima, disciplinascursadas)
-*        disciplinacursadas referencia DisciplinasCursadas(código)
+Pré-requisito(Obrigatório, Eixo, Carga horária mínima, Carga horária máxima)
 
-PedidoDeMatrícula(sessão,CHmin,CHmáx, tipo,matricula,disciplina)
+
+DisciplinasExigidas(disciplina, préRequisito)
+*       disciplina referencia Disciplina(código)
+*       préRequisito referencia Pré-requisito(obrigatório)
+
+PedidoDeMatrícula(sessão,CHmin,CHmáx, tipo,<u>matricula</u>,<u>disciplina</u>)
 *        matricula referencia Matricula(numero)
 *        disciplina referencia disciplina(código)
 
