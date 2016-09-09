@@ -34,7 +34,7 @@ Horário(<u>**hora**</u>, <u>**dia da semana**</u>, <u>**Semana A/B**</u>, <u>**
 
 Pré-Requisito(<u>**disciplina**</u>, <u>**préRequisito**</u>)
 *       disciplina referencia Disciplina(código)
-*       préRequisito referencia Discuplina(código)
+*       préRequisito referencia Disciplina(código)
 
 ***
 
@@ -61,8 +61,8 @@ DisciplinasMinistradas(<u>**professor**</u>, <u>**disciplina**</u>)
 
 ***
 
-Currículo(<u>**número**</u>, implantação, <u>curso</u>)
-*        curso referencia Curso(número)
+Currículo(<u>**disciplina**</u>, <u>**implantação**</u>)
+*        disciplina referencia Disciplina(código)
 
 ***
 
