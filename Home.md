@@ -13,8 +13,9 @@ Aluno (<u>**documento**</u>, nome, telefone, e-mail)
 
 ***
 
-Curso(<u>**número**</u>, nome, <u>câmpus</u>)
+Curso(<u>**número**</u>,CHmín, CHmáx, nome, <u>câmpus</u>, currículo)
 *       câmpus referencia Câmpus(nome)
+*       currículo referencia(implantação, disciplina)
 
 ***
 Matrícula(<u>**número**</u>, <u>aluno</u>, <u>curso</u>)
@@ -38,7 +39,7 @@ Pré-Requisito(<u>**disciplina**</u>, <u>**préRequisito**</u>)
 
 ***
 
-PedidoDeMatrícula(<u>**sessão**</u>, CHmin, CHmáx, tipo, <u>matrícula</u>, <u>disciplina</u>)
+PedidoDeMatrícula(<u>**sessão**</u>,<u>**tipo**</u>, <u>**matrícula**</u>, <u>**disciplina**</u>)
 *        matrícula referencia Matrícula(número)
 *        disciplina referencia disciplina(código)
 
