@@ -70,7 +70,7 @@ Currículo(<u>**número**</u>, implantação, <u>curso</u>)
 
 ***
 
-Campus(<u>**nome**</u>)
+Câmpus(<u>**nome**</u>)
 
 ***
 
