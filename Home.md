@@ -51,7 +51,7 @@ Disciplina(<u>**código**</u>, nome, CH, <u>fase</u>, <u>horário</u>, <u>dia da
 
 ***
 
-Professor(<u>**documento**</u>, nome, <u>campus</u>)
+Professor(<u>**documento**</u>, nome, <u>câmpus</u>)
 *       câmpus referencia Câmpus(nome)
 
 ***
