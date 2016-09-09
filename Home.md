@@ -9,7 +9,7 @@ Legenda:
 
 ***
 
-Aluno (<u>**documento**</u>, nome, idade, telefone, e-mail)
+Aluno (<u>**documento**</u>, nome, telefone, e-mail)
 
 ***
 
@@ -27,18 +27,14 @@ DisciplinasCursadas( <u>**matrícula**</u>, <u>**disciplina**</u>)
 *        disciplina referencia Disciplina(código)
 
 ***
-Horário(<u>**hora**</u>, <u>**dia da semana**</u>, Semana A/B, <u>anos</u>, <u>semestre</u>)
-*       semestre referencia Semestre(semestre)
-*       anos referencia Semestre(ano)
-
-***
-Pré-requisito(<u>**obrigatório**</u>, Eixo, CH mín)
-
-***
-
-DisciplinasExigidas(<u>**disciplina**</u>, <u>**préRequisito**</u>)
+Horário(<u>**hora**</u>, <u>**dia da semana**</u>, <u>**Semana A/B**</u>, <u>**anos**</u>, <u>**semestre**</u>, <u>**ano**</u>, <u>**disciplina**</u>)
 *       disciplina referencia Disciplina(código)
-*       préRequisito referencia Pré-requisito(obrigatório)
+
+***
+
+Pré-Requisito(<u>**disciplina**</u>, <u>**préRequisito**</u>)
+*       disciplina referencia Disciplina(código)
+*       préRequisito referencia Discuplina(código)
 
 ***
 
@@ -71,9 +67,5 @@ Currículo(<u>**número**</u>, implantação, <u>curso</u>)
 ***
 
 Câmpus(<u>**nome**</u>)
-
-***
-
-Semestre(<u>**ano**</u>, <u>**semestre**</u>)
 
 ***
