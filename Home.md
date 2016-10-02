@@ -1,3 +1,73 @@
+#Diagrama ER- versão_2
+
+Legenda:
+
+1. Formato de entidade: Entidade (atributos)
+2. Identificador único: <u>**negrito e sublinhado**</u>
+3. Referência: <u>sublinhado</u> e identificado posteriormente
+***
+
+Câmpus(<u>**id**</u>, nome)
+
+***
+
+Aluno (<u>**id**</u>, documento, nome, telefone, e-mail)
+
+***
+
+Disciplina(<u>**id**</u>, código, nome, CH, Cmin)
+
+***
+
+Curso(<u>**id**</u>,número, CHmín, CHmáx, nome, <u>câmpus</u>)
+*       câmpus referencia Câmpus(id)
+
+***
+
+Currículo(<u>**id**</u>, <u>curso</u>, implantação, <u>disciplina</u>)
+*        curso referencia Curso(id)
+*        disciplina referencia Disciplina(id)
+
+***
+Matrícula(<u>**id**</u>,número, <u>aluno</u>, <u>curso</u>)
+*        aluno referencia Aluno(id)
+*        curso referencia Curso(id)
+
+***
+DisciplinasCursadas( <u>**id**</u>, <u>matrícula</u>, <u>disciplina</u>)
+*        matrícula referencia Matrícula(id)
+*        disciplina referencia Disciplina(id)
+
+***
+Horário(<u>**id**</u>, hora, dia da semana, Semana A/B, anos, semestre, ano, <u>disciplina</u>)
+*       disciplina referencia Disciplina(id)
+
+***
+
+Pré-Requisito(<u>**id**</u>, <u>disciplina</u>, <u>préRequisito</u>)
+*       disciplina referencia Disciplina(id)
+*       préRequisito referencia Disciplina(id)
+
+***
+
+PedidoDeMatrícula(<u>**id**</u>,sessão,tipo, <u>matrícula</u>, <u>disciplina</u>)
+*        matrícula referencia Matrícula(id)
+*        disciplina referencia disciplina(id)
+
+***
+
+Professor(<u>**id**</u>,documento, nome, <u>câmpus</u>)
+*       câmpus referencia Câmpus(id)
+
+***
+
+DisciplinasMinistradas(<u>**id**</u>, <u>professor</u>, <u>disciplina</u>)
+*        disciplina referencia Disciplina(id)
+*        professor referencia Professor(id)
+
+***
+
+
 #Diagrama ER projeto BCD 2016-2
 
 Legenda:
