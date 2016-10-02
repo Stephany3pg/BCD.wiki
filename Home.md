@@ -68,7 +68,7 @@ DisciplinasMinistradas(<u>**id**</u>, <u>professor</u>, <u>disciplina</u>)
 ***
 
 
-#Diagrama ER projeto BCD 2016-2
+#Diagrama ER-versão_1
 
 Legenda:
 
