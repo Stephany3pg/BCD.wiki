@@ -15,7 +15,7 @@ Aluno (<u>**id**</u>, documento, nome, telefone, e-mail)
 
 ***
 
-Disciplina(<u>**id**</u>, código, nome, CH, Cmin)
+Disciplina(<u>**id**</u>, código, nome, CH, CHmin)
 
 ***
 
