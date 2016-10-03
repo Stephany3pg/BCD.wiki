@@ -5,6 +5,8 @@ Legenda:
 1. Formato de entidade: Entidade (atributos)
 2. Identificador único: <u>**negrito e sublinhado**</u>
 3. Referência: <u>sublinhado</u> e identificado posteriormente
+
+
 ***
 
 Câmpus(<u>**id**</u>, nome)
